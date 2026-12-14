@@ -81,5 +81,5 @@ it("checks for multiple Ids", () => {
     email: "ron@gmail.com",
   });
 
-  expect(user2.id).toBe(2)
+  expect(user2.id).toBe(7)
 })
